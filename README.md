@@ -19,6 +19,14 @@ O script atua no login e na ação `documento_assinar` do SEI do TRE-CE. O armaz
 
 Este repositório mantém o código-fonte do script. Para publicar uma versão no [Greasy Fork](https://greasyfork.org/pt-BR), copie o conteúdo do arquivo `.user.js` para o formulário de publicação. A versão está no campo `@version` do cabeçalho.
 
+## Versão 1.4.0
+
+Após atualizar, entre novamente no SEI e abra a assinatura na mesma aba. O script guarda o login informado no envio do formulário em `sessionStorage`. A primeira janela de assinatura associa esse login ao nome que o SEI traz preenchido. Confira se o assinante inicial corresponde à conta usada para entrar. Essa associação é uma referência local, sem verificação de identidade pelo servidor.
+
+O navegador recebe o login em um campo auxiliar sem atributo `name`. Ao editar o assinante, o script remove esse campo e limpa a senha. O script armazena apenas o login e o nome de referência na sessão da aba. A senha fica sob controle do navegador e do SEI.
+
+Em outra aba ou com o armazenamento bloqueado, pode ser preciso clicar no campo de senha e selecionar a credencial. O navegador decide quando preencher.
+
 ## Versão 1.3.0
 
 Adiciona o campo de senha nativo ao formulário de assinatura de documentos, incluindo quando o SEI o abre em um quadro interno.

@@ -1,7 +1,8 @@
 // ==UserScript==
 // @name         SEI TRE-CE | Campo de senha nativo
 // @namespace    https://sei.tre-ce.jus.br/
-// @version      1.4.0
+// @version      1.4.1
+// @author       Ramon Machado
 // @license      MIT
 // @description  Restaura o campo de senha padrão no login e na assinatura de documentos no SEI do TRE-CE.
 // @match        https://sei.tre-ce.jus.br/sip/login.php*
